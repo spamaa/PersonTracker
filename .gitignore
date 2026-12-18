@@ -1,0 +1,21 @@
+out/
+doc_secret/
+
+# Generated model artifacts
+*.pt
+
+# Generated test output
+models/test/*.bin
+models/test/output.jpg
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+
+# Model evaluation results
+models/candidates/*/results/
+
+# COCO 2017 dataset
+models/candidates/coco2017/

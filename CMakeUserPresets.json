@@ -1,0 +1,32 @@
+{
+    "version": 6,
+    "configurePresets": [
+        {
+            "name": "local-dependencies",
+            "hidden": true,
+            "environment": {
+                "DEPENDENCIES_ROOT": "C:/work/dev"
+            }
+        },
+        {
+            "name": "windows-local",
+            "inherits": [
+                "windows-msvc",
+                "local-dependencies"
+            ],
+            "displayName": "Windows x64 - Local development"
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "local-debug",
+            "configurePreset": "windows-local",
+            "configuration": "Debug"
+        },
+        {
+            "name": "local-release",
+            "configurePreset": "windows-local",
+            "configuration": "Release"
+        }
+    ]
+}
